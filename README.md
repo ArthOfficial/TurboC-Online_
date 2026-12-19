@@ -1,3 +1,11 @@
+<div align="center">
+
+![TurboC++ Online Hero Banner](./docs/images/hero-banner.jpg)
+
+> **Browser-native Borland Turbo C++ 3.2 powered by WebAssembly DOSBox & JS-DOS — zero ads, instant file import, and 0.3s live code injection at https://turbocplus.vercel.app/.**
+
+</div>
+
 # Turbo C++ Online (TurboC-Online_)
 
 <div align="center">
